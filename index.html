@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXUS Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-container">
+  <h2>Welcome to NEXUS</h2>
+
+  <input type="text" id="emailOrPhone" placeholder="Email" />
+  <input type="password" id="password" placeholder="Password" />
+
+  <button id="loginBtn">Login</button>
+  <button id="googleLoginBtn">Login with Google</button>
+
+  <div id="chatbot">
+    <p id="chatbot-response">Hi! Need help?</p>
+    <input type="text" id="chatbot-input" placeholder="Ask something..." />
+    <button id="chatbot-send">Send</button>
+  </div>
+</div>
+
+<script type="module" src="app.js"></script>
+<script type="module" src="chatbot.js"></script>
+</body>
+</html>
